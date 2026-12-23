@@ -55,20 +55,20 @@ Two modules a week, for 8 weeks.
 | **8** | Cost optimisation | Data, AI, migration and final practice questions |
 
 <details>
-<summary><strong>🔎 See every service by week</strong></summary>
+<summary><strong>🔎 Key services you'll learn each week</strong></summary>
 
-**Main focus** gets a full explanation. **Good to know** gets a short "what it is and when to use it".
+| Week | Key services and topics |
+|---|---|
+| **1** | Cloud basics, how AWS works, the main service families |
+| **2** | Regions, Availability Zones, IAM |
+| **3** | EC2, VPC, subnets, security groups |
+| **4** | Load balancing, Auto Scaling, Route 53, CloudFront |
+| **5** | S3, EBS, EFS, RDS, Aurora, DynamoDB |
+| **6** | Lambda, API Gateway, SQS, SNS, ECS, EKS |
+| **7** | KMS, WAF, GuardDuty, CloudWatch, CloudTrail, backups |
+| **8** | Cost tools, data and AI services, migration, final practice |
 
-| Week | Main focus | Good to know |
-|---|---|---|
-| **1** | Cloud models, shared responsibility, AWS history, service families, exam overview | — |
-| **2** | Regions, Availability Zones, IAM, Organizations, IAM Identity Center | Edge locations, Wavelength, Console, CLI, Well-Architected Tool, Health Dashboard, Artifact, Control Tower, Resource Access Manager, Directory Service, Cognito |
-| **3** | EC2, VPC, subnets, route tables, security groups, network ACLs, NAT, VPC endpoints | Elastic Beanstalk, Batch, PrivateLink |
-| **4** | Elastic Load Balancing, Auto Scaling, Route 53, CloudFront | Global Accelerator, Site-to-Site VPN, Client VPN, Direct Connect, Transit Gateway, VPC peering |
-| **5** | S3 and Glacier, EBS, EFS, RDS, Aurora, DynamoDB, ElastiCache | FSx, RDS Proxy, Aurora Serverless, DocumentDB, Keyspaces, Neptune |
-| **6** | Lambda, API Gateway, SQS, SNS, EventBridge, ECS, EKS, Fargate | Step Functions, ECR, Amazon MQ, AppFlow, Amplify, Device Farm, Serverless Application Repository, ECS Anywhere, EKS Anywhere, EKS Distro, Proton |
-| **7** | KMS, Secrets Manager, WAF, Shield, GuardDuty, CloudWatch, CloudTrail, AWS Backup, recovery strategies | CloudHSM, Certificate Manager, Network Firewall, Firewall Manager, Inspector, Macie, Detective, Security Hub, Config, X-Ray, Systems Manager, CloudFormation, Service Catalog, License Manager, Managed Grafana, Managed Service for Prometheus |
-| **8** | Spot, Reserved Instances, Savings Plans, Cost Explorer, Budgets, Kinesis, Athena, Glue, Redshift, DMS, DataSync | **Cost:** Cost and Usage Report, Compute Optimizer<br>**Data:** Kinesis Video Streams, MSK, Lake Formation, EMR, OpenSearch Service, Amazon Quick, Data Exchange, Data Pipeline<br>**AI:** SageMaker AI, Comprehend, Lex, Polly, Rekognition, Textract, Transcribe, Translate<br>**Migration:** Application Discovery Service, Application Migration Service, Transfer Family, Snow Family, Storage Gateway, Outposts, VMware Cloud on AWS |
+Starting from zero? You don't need to know any of these names yet. We'll take them one at a time, and cover the smaller exam topics along the way.
 
 </details>
 
