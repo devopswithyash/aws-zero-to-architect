@@ -441,7 +441,7 @@ Then reply to one other person: what would make their choice fail? I'll feature 
 - **Deployment models** (public, private, hybrid, multi-cloud) decide where it runs.
 - AWS secures the cloud. You secure what you put in it.
 
-**Next, Module 2:** Introduction to AWS, out on Sunday 27 December. How did an online shop end up building the world's largest cloud, and what does the exam expect from you?
+**Next, Module 2:** Introduction to AWS. How did an online shop end up building the world's largest cloud, and what does the exam expect from you?
 
 **Read more**
 
