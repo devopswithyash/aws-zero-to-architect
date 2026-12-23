@@ -30,12 +30,14 @@ By the end of this series, you'll be able to:
 
 ---
 
-### 📦 What's in Every Module
+### 📦 How Every Module Works
 
-- 💡 **Why learn this module:** a one-minute read before you start
-- 📖 **The lesson:** real situations, simple analogies and tables
-- ❓ **Quick quiz:** 10 questions, with every option explained
-- 🧠 **Brainstorming:** scenarios with no answers given, discussed the following week
+In today's fast-paced world, we've almost forgotten the best way to study: reading on your own, brainstorming, and thinking an idea through until it stays with you. Short videos and instant answers feel fast, but they fade just as fast. So every module mixes a few techniques to keep you learning, not just scrolling:
+
+- 💡 **Why learn this module:** a one-minute read that gives you a reason to go through the lesson
+- 📖 **The lesson:** self-reading at your own pace, with real situations, simple analogies and tables
+- ❓ **Quick quiz:** 10 questions with every option explained, so even the wrong answers teach you something
+- 🧠 **Brainstorming:** scenarios with no answers given. Sit with them, share your thinking, and we discuss them the following week
 
 ---
 
